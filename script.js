@@ -4,6 +4,7 @@ function trocarCor() {
   document.getElementById("foto-produto").src =
     "camiseta-" + cor + ".png";
 }
+}
 function comprar() {
   const cor = document.getElementById("cor").value;
   const tamanho = document.getElementById("tamanho").value;
