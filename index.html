@@ -18,7 +18,9 @@
   <main>
     <section class="produto">
       <div class="imagem">
-        <span>DROP 001</span>
+  <img id="foto-produto"
+       src="camiseta-preta.jpg"
+       alt="Camiseta oversized SWZY SHOP">
       </div>
 
       <div class="info">
@@ -31,13 +33,13 @@
         <h3>R$ 79,90</h3>
         <p class="frete">Frete grátis em regiões selecionadas</p>
 
-        <label for="cor">Cor</label>
-        <select id="cor">
-          <option>Preto</option>
-          <option>Branco</option>
-          <option>Marrom</option>
-          <option>Bege</option>
-        </select>
+        <label for="cor">Escolha a cor</label>
+<select id="cor" onchange="trocarCor()">
+  <option value="preta">Preto</option>
+  <option value="branca">Branco</option>
+  <option value="marrom">Marrom</option>
+  <option value="bege">Bege</option>
+</select>
 
         <label for="tamanho">Tamanho</label>
         <select id="tamanho">
