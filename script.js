@@ -2,7 +2,7 @@ function trocarCor() {
   const cor = document.getElementById("cor").value;
 
   document.getElementById("foto-produto").src =
-    "camiseta-" + cor + ".jpg";
+    "camiseta-" + cor + ".png";
 }
 function comprar() {
   const cor = document.getElementById("cor").value;
@@ -31,5 +31,5 @@ function trocarCor() {
   const cor = document.getElementById("cor").value;
 
   document.getElementById("foto-produto").src =
-    "camiseta-" + cor + ".jpg";
+    "camiseta-" + cor + ".png";
 }
