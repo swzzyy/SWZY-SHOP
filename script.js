@@ -26,10 +26,4 @@ function comprar() {
     "https://wa.me/" + telefone + "?text=" + mensagem,
     "_blank"
   );
-}
-function trocarCor() {
-  const cor = document.getElementById("cor").value;
-
-  document.getElementById("foto-produto").src =
-    "camiseta-" + cor + ".png";
-}
+  
