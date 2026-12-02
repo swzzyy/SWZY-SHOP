@@ -1,8 +1,22 @@
+
 function trocarCor() {
   const cor = document.getElementById("cor").value;
+  const foto = document.getElementById("foto-produto");
 
-  document.getElementById("foto-produto").src =
-    "camiseta-" + cor + ".png";
+  const imagens = {
+    preta: "camiseta-preta.png",
+    branca: "camiseta-branca.png",
+    marrom: "camiseta-marrom.png",
+    bege: "camiseta-bege.png"
+  };
+
+  foto.src = imagens[cor];
+
+  foto.onerror = function() {
+    alert("Não foi possível encontrar a imagem: " + imagens[cor]);
+  };
+}
+
 }
 }
 function comprar() {
