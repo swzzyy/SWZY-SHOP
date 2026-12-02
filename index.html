@@ -4,73 +4,93 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>SWZY SHOP | Streetwear</title>
-  <meta name="description" content="SWZY STYLE - Streetwear e estilo urbano.">
+
+  <meta name="description" content="SWZY SHOP - Streetwear e estilo urbano.">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <header>
-    <h1>SWZY SHOP</h1>
-    <p>STREETWEAR • ESSENTIAL COLLECTION</p>
+  <header class="cabecalho">
+    <a href="#" class="logo">SWZY<span>SHOP</span></a>
+    <p>STREETWEAR • URBAN CULTURE</p>
   </header>
 
-  <main>
+  <main class="container">
+
     <section class="produto">
-      <div class="imagem">
-  <img id="foto-produto"
-       src="camiseta-preta.png"
-       src="camiseta-marrom.png"
-       src="camiseta-branco.png"
-       src="camiseta-bege.png"
-       alt="Camiseta oversized SWZY SHOP">
+
+      <div class="imagem-produto">
+        <img
+          id="foto-produto"
+          src="camiseta-preta.png"
+          alt="Camiseta oversized SWZY SHOP"
+        >
+        <span class="etiqueta">DROP 001</span>
       </div>
 
-      <div class="info">
+      <div class="informacoes">
+
         <p class="categoria">COLEÇÃO ESSENTIAL</p>
-        <h2>Camiseta Oversized</h2>
+
+        <h1>Camiseta Oversized</h1>
+
         <p class="descricao">
-          Estilo, conforto e liberdade. Modelagem oversized em 100% algodão.
+          Estilo, conforto e liberdade.
+          Modelagem oversized em 100% algodão.
         </p>
 
-        <h3>R$ 79,90</h3>
-        <p class="frete">Frete grátis em regiões selecionadas</p>
+        <div class="preco">
+          R$ 79,90
+        </div>
 
-        <label for="cor">Escolha a cor</label>
+        <p class="frete">
+          Frete grátis em regiões selecionadas
+        </p>
 
-<select id="cor" onchange="trocarCor()">
-  <option value="preta">Preto</option>
-  <option value="branca">Branco</option>
-  <option value="marrom">Marrom</option>
-  <option value="bege">Bege</option>
-</select>
+        <label for="cor">ESCOLHA A COR</label>
 
-<div class="imagem">
-  <img id="foto-produto"
-       src="camiseta-preta.png"
-       alt="Camiseta oversized SWZY SHOP">
-</div>
-
-
-        <label for="tamanho">Tamanho</label>
-        <select id="tamanho">
-          <option value="">Selecione</option>
-          <option>P</option>
-          <option>M</option>
-          <option>G</option>
-          <option>GG</option>
+        <select id="cor" onchange="trocarCor()">
+          <option value="preta">Preto</option>
+          <option value="branca">Branco</option>
+          <option value="marrom">Marrom</option>
+          <option value="bege">Bege</option>
         </select>
 
-        <button onclick="comprar()">COMPRAR AGORA</button>
+        <label for="tamanho">ESCOLHA O TAMANHO</label>
+
+        <select id="tamanho">
+          <option value="">Selecione seu tamanho</option>
+          <option value="P">P</option>
+          <option value="M">M</option>
+          <option value="G">G</option>
+          <option value="GG">GG</option>
+        </select>
+
+        <button onclick="comprar()">
+          COMPRAR AGORA
+        </button>
+
+        <p class="seguranca">
+          Atendimento e pedidos pelo WhatsApp
+        </p>
+
       </div>
+
     </section>
+
   </main>
 
   <footer>
-    <p>SWZY SHOP © 2026</p>
-    <p>ESTILO É ATITUDE.</p>
+    <h2>SWZY SHOP</h2>
+    <p>STYLE IS AN ATTITUDE.</p>
+    <p>© 2026 SWZY SHOP</p>
   </footer>
 
   <script src="script.js"></script>
+
 </body>
 </html>
