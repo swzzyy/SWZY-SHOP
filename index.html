@@ -4,93 +4,85 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>SWZY SHOP | Streetwear</title>
-
-  <meta name="description" content="SWZY SHOP - Streetwear e estilo urbano.">
-
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <header class="cabecalho">
-    <a href="#" class="logo">SWZY<span>SHOP</span></a>
-    <p>STREETWEAR • URBAN CULTURE</p>
-  </header>
+<header class="cabecalho">
+  <a href="#" class="logo">SWZY SHOP</a>
+  <p>STREETWEAR • URBAN CULTURE</p>
+</header>
 
-  <main class="container">
+<main class="container">
 
-    <section class="produto">
+  <section class="produto">
+    <div class="imagem-produto">
+      <img id="foto-produto" src="camiseta-preta.png"
+           alt="Camiseta oversized">
+      <span class="etiqueta">DROP 001</span>
+    </div>
 
-      <div class="imagem-produto">
-        <img
-          id="foto-produto"
-          src="camiseta-preta.png"
-          alt="Camiseta oversized SWZY SHOP"
-        >
-        <span class="etiqueta">DROP 001</span>
-      </div>
+    <div class="informacoes">
+      <p class="categoria">COLEÇÃO ESSENTIAL</p>
+      <h1>Camiseta Oversized</h1>
+      <p class="descricao">
+        Estilo, conforto e liberdade. Modelagem oversized em 100% algodão.
+      </p>
 
-      <div class="informacoes">
+      <div class="preco">R$ 79,90</div>
+      <p class="frete">Frete grátis em regiões selecionadas</p>
 
-        <p class="categoria">COLEÇÃO ESSENTIAL</p>
+      <label for="cor">ESCOLHA A COR</label>
+      <select id="cor" onchange="trocarCor()">
+        <option value="preta">Preto</option>
+        <option value="branca">Branco</option>
+        <option value="marrom">Marrom</option>
+        <option value="bege">Bege</option>
+      </select>
 
-        <h1>Camiseta Oversized</h1>
+      <label for="tamanho">ESCOLHA O TAMANHO</label>
+      <select id="tamanho">
+        <option value="">Selecione seu tamanho</option>
+        <option value="P">P</option>
+        <option value="M">M</option>
+        <option value="G">G</option>
+        <option value="GG">GG</option>
+      </select>
 
-        <p class="descricao">
-          Estilo, conforto e liberdade.
-          Modelagem oversized em 100% algodão.
-        </p>
+      <label for="quantidade">QUANTIDADE</label>
+      <input id="quantidade" type="number" min="1" max="20" value="1">
 
-        <div class="preco">
-          R$ 79,90
-        </div>
+      <button onclick="adicionarCarrinho()">
+        ADICIONAR AO CARRINHO
+      </button>
+    </div>
+  </section>
 
-        <p class="frete">
-          Frete grátis em regiões selecionadas
-        </p>
+  <section class="carrinho">
+    <h2>SEU CARRINHO</h2>
+    <div id="itens-carrinho">
+      <p class="vazio">Seu carrinho está vazio.</p>
+    </div>
 
-        <label for="cor">ESCOLHA A COR</label>
+    <div class="total">
+      <span>Subtotal</span>
+      <strong id="subtotal">R$ 0,00</strong>
+    </div>
 
-        <select id="cor" onchange="trocarCor()">
-          <option value="preta">Preto</option>
-          <option value="branca">Branco</option>
-          <option value="marrom">Marrom</option>
-          <option value="bege">Bege</option>
-        </select>
+    <button onclick="finalizarCompra()">
+      FINALIZAR PEDIDO
+    </button>
+  </section>
 
-        <label for="tamanho">ESCOLHA O TAMANHO</label>
+</main>
 
-        <select id="tamanho">
-          <option value="">Selecione seu tamanho</option>
-          <option value="P">P</option>
-          <option value="M">M</option>
-          <option value="G">G</option>
-          <option value="GG">GG</option>
-        </select>
+<footer>
+  <h2>SWZY SHOP</h2>
+  <p>STYLE IS AN ATTITUDE.</p>
+  <p>© 2026 SWZY SHOP</p>
+</footer>
 
-        <button onclick="comprar()">
-          COMPRAR AGORA
-        </button>
-
-        <p class="seguranca">
-          Atendimento e pedidos pelo WhatsApp
-        </p>
-
-      </div>
-
-    </section>
-
-  </main>
-
-  <footer>
-    <h2>SWZY SHOP</h2>
-    <p>STYLE IS AN ATTITUDE.</p>
-    <p>© 2026 SWZY SHOP</p>
-  </footer>
-
-  <script src="script.js"></script>
-
+<script src="script.js"></script>
 </body>
 </html>
